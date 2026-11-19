@@ -1590,7 +1590,7 @@
 				</setting>
 				<setting id="swanstation_Controller1_SteeringDeadzone" type="string" label="30060" help="30304">
 					<level>0</level>
-					<default>0.10</default>
+					<default>0.00</default>
 					<constraints>
 						<options>
 							<option>0.00</option>
@@ -2149,7 +2149,7 @@
 				</setting>
 				<setting id="swanstation_Controller2_SteeringDeadzone" type="string" label="30068" help="30304">
 					<level>0</level>
-					<default>0.10</default>
+					<default>0.00</default>
 					<constraints>
 						<options>
 							<option>0.00</option>
@@ -2488,7 +2488,7 @@
 				</setting>
 				<setting id="swanstation_Controller3_SteeringDeadzone" type="string" label="30074" help="30304">
 					<level>0</level>
-					<default>0.10</default>
+					<default>0.00</default>
 					<constraints>
 						<options>
 							<option>0.00</option>
@@ -2827,7 +2827,7 @@
 				</setting>
 				<setting id="swanstation_Controller4_SteeringDeadzone" type="string" label="30080" help="30304">
 					<level>0</level>
-					<default>0.10</default>
+					<default>0.00</default>
 					<constraints>
 						<options>
 							<option>0.00</option>
